@@ -49,5 +49,5 @@ extension=gearman.so
 sudo /usr/sbin/apachectl restart
 ```
 
-Verify if Gearman is added by searching in <?php phpinfo(); ?> for gearman.
+Verify if Gearman is added by searching in ```<?php phpinfo(); ?>``` for gearman.
 
