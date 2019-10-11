@@ -46,4 +46,4 @@ sudo /usr/sbin/apachectl restart
 <?php phpinfo(); ?>
 ```
 
-### Verify your PHP version, if you run the commands above, you should have PHP v7.2 installed
+### You should have PHP v7.2 installed if you run the commands above
