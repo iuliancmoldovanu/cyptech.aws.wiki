@@ -51,6 +51,3 @@ sudo /usr/sbin/apachectl restart
 
 Verify if Gearman is added by searching in to <?php phpinfo(); ?> for gearman.
 
-# THIS IS IT !!!
-Note: any questions, ask Iulian
-
