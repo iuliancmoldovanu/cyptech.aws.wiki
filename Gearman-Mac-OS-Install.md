@@ -31,7 +31,7 @@ make test
 #### Find Loaded Configuration File the php.ini path to update
 Example:  Loaded Configuration File: /usr/local/etc/php/7.2/php.ini
 
-``` phpinfo() ``` and search for "Loaded Configuration File"
+``` <?php phpinfo(); ?> ``` and search for "Loaded Configuration File"
 
 CLI:
 ```
