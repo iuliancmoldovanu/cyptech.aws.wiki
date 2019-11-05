@@ -1,4 +1,4 @@
-[supervisor](https://www.vultr.com/docs/installing-and-configuring-supervisor-on-ubuntu-16-04)
+[https://www.vultr.com/docs/installing-and-configuring-supervisor-on-ubuntu-16-04](https://www.vultr.com/docs/installing-and-configuring-supervisor-on-ubuntu-16-04)
 
 Installing and Configuring Supervisor on Ubuntu 16.04
 Published on: Mon, Jan 15, 2018 at 4:14 pm EST Linux Guides Server Apps Ubuntu
