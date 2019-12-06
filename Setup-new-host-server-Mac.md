@@ -1,0 +1,16 @@
+```
+sudo nano /etc/apache2/extra/httpd-vhosts.conf
+```
+
+**Update the code bellow and add it httpd-vhosts.conf:**
+```
+<VirtualHost *:80>
+    ServerAdmin webmaster@dummy-host.example.com
+    DocumentRoot "/usr/docs/dummy-host.example.com"
+    ServerName dummy-host.example.com
+    ServerAlias www.dummy-host.example.com
+    ErrorLog "/private/var/log/apache2/dummy-host.example.com-error_log"
+    CustomLog "/private/var/log/apache2/dummy-host.example.com-access_log" common
+</VirtualHost>
+```
+
