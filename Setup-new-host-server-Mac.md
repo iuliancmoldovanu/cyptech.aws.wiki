@@ -11,6 +11,11 @@ sudo nano /etc/apache2/extra/httpd-vhosts.conf
     ServerAlias www.dummy-host.example.com
     ErrorLog "/private/var/log/apache2/dummy-host.example.com-error_log"
     CustomLog "/private/var/log/apache2/dummy-host.example.com-access_log" common
+    <Directory /usr/docs/dummy-host.example.com/>
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
 </VirtualHost>
 ```
 
