@@ -27,3 +27,8 @@ Paste the new url:
 ```
 127.0.0.1 dummy-host.example.com
 ```
+
+Restart server:
+```
+sudo apachectl restart
+```
