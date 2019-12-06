@@ -19,3 +19,11 @@ sudo nano /etc/apache2/extra/httpd-vhosts.conf
 </VirtualHost>
 ```
 
+```
+sudo nano /etc/hosts
+```
+
+Paste the new url:
+```
+127.0.0.1 dummy-host.example.com
+```
