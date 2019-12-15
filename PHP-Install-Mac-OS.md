@@ -47,3 +47,7 @@ sudo /usr/sbin/apachectl restart
 ```
 
 ### You should have PHP v7.2 installed if you run the commands above
+
+
+
+https://getgrav.org/blog/macos-catalina-apache-multiple-php-versions
