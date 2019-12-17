@@ -32,3 +32,7 @@ Restart server:
 ```
 sudo apachectl restart
 ```
+or 
+```
+sudo /usr/sbin/apachectl restart
+```
