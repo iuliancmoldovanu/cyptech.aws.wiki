@@ -2,6 +2,49 @@ Setup AWS EC2 Instance
 SSH, HTTP and MYSQL
 
 Connect SSH command
-chmod 400 path/to/xxx.pem
-ssh -i path/to/xxx.pem ubuntu@ecX-XX-XX-XX-XX.xxxxxx.compute.amazonaws.com
+$ chmod 400 path/to/xxx.pem
+$ ssh -i path/to/xxx.pem ubuntu@ecX-XX-XX-XX-XX.xxxxxx.compute.amazonaws.com
 
+Install Apache
+$ sudo apt-get update
+$ sudo apt-get install apache2
+Check your Web Server
+$ sudo systemctl status apache2
+
+#Paste your IP address in the browser and you should see "Apache2 Ubuntu Default Page"
+
+Installing MySQL
+$ sudo apt-get update
+$ sudo apt-get install mysql-server
+
+Install phpMyAdmin
+$ sudo apt-get update
+
+Warning: When the first prompt appears, apache2 is highlighted, but not selected. If you do not hit Space to select Apache, the installer will not move the necessary files during installation. Hit Space, Tab, and then Enter to select Apache.
+
+$ sudo apt-get install phpmyadmin php-mbstring php-gettext
+
+#Paste your IP address in the browser xx.xxx.xxx.xxx/phpmyadmin and you should Login for PhpMyAdmin
+
+Installing PHP and Extensions
+$ sudo apt-get upgrade
+$ sudo add-apt-repository ppa:ondrej/php
+$ sudo apt-get update
+$ sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring
+$ sudo apt-get install php-pear
+$ sudo apt-get -y install php7.3-dev
+$ sudo apt-get -y install gcc make autoconf libc-dev pkg-config
+$ sudo apt-get -y install libmcrypt-dev
+$ sudo pecl install mcrypt-1.0.2
+$ sudo apt-get install libapache2-mod-php7.3
+
+$ sudo nano /etc/php/7.3/apache2/php.ini
+And add "extension=mcrypt.so" to php.ini
+
+Installing Compser
+$ cd /tmp
+$ curl -sS https://getcomposer.org/installer | php
+$ sudo mv composer.phar /usr/local/bin/composer
+
+Install Git
+sudo apt-get install git
