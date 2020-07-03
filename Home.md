@@ -48,9 +48,17 @@ Install Git\
 $ `sudo apt-get install git`\
 \
 ISSUES:\
-increase\
+increase upload mysql file\
 $ `sudo nano /etc/php/7.0/apache2/php.ini`\
 \
 memory_limit = 1500M\
 post_max_size = 1500M\
 upload_max_filesize = 1500M\
+\
+#Setup Virtual Server
+$ `cd /etc/apache2/sites-available`\
+$`sudo nano laravel.conf`\
+$ `sudo a2dissite 000-default.conf`\
+$ `sudo a2ensite filename.conf`\
+$ `sudo a2enmod rewrite`\
+$ `sudo service apache2 restart`\
