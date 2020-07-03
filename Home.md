@@ -31,6 +31,7 @@ $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
 $ `sudo apt-get update`\
 $ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring`\
+$ `sudo apt-get install zip unzip php7.3-zip`\
 $ `sudo apt-get install php-pear`\
 $ `sudo apt-get -y install php7.3-dev`\
 $ `sudo apt-get -y install gcc make autoconf libc-dev pkg-config`\
@@ -65,3 +66,21 @@ Installing Composer\
 $ `sudo curl -s https://getcomposer.org/installer | php`\
 $ `sudo mv composer.phar /usr/local/bin/composer`\
 $ `composer install`\
+
+1) Creating 1gb memory swapfile when runout of memory:\
+$ `sudo fallocate -l 1G /swapfile`\
+\
+$ `sudo dd if=/dev/zero of=/swapfile bs=1024 count=1048576`\
+#This command created the /swapfile file with 1GB in size.\
+\
+2) Configuring file to swap:\
+\
+$ `sudo chmod 600 /swapfile`\
+$ `sudo mkswap /swapfile`\
+3) Enable swap:\
+\
+$ `sudo swapon /swapfile`\
+#To see result you can run free -m or see on htop\
+#Example: $ sudo free -m
+
+
