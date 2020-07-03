@@ -41,13 +41,6 @@ $ `sudo apt-get install libapache2-mod-php7.3`\
 $ `sudo nano /etc/php/7.3/apache2/php.ini`\
 And add "extension=mcrypt.so" to php.ini\
 \
-Installing Composer\
-$ `sudo curl -s https://getcomposer.org/installer | php`\
-$ `sudo mv composer.phar /usr/local/bin/composer`\
-\
-Install Git\
-$ `sudo apt-get install git`\
-\
 ISSUES:\
 increase upload mysql file\
 $ `sudo nano /etc/php/7.0/apache2/php.ini`\
@@ -63,3 +56,12 @@ $ `sudo a2dissite 000-default.conf`\
 $ `sudo a2ensite **filename.conf**`\
 $ `sudo a2enmod rewrite`\
 $ `sudo service apache2 restart`\
+\
+Install Git\
+$ `sudo apt-get install git`\
+$ `git clone **https://github.com/xxxxxxxx**`\
+\
+Installing Composer\
+$ `sudo curl -s https://getcomposer.org/installer | php`\
+$ `sudo mv composer.phar /usr/local/bin/composer`\
+$ `composer install`\
