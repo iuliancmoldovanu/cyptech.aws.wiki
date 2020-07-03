@@ -30,10 +30,8 @@ Installing PHP and Extensions\
 $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
 $ `sudo apt-get update`\
-$ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring`\
-$ `sudo apt-get install zip unzip php7.3-zip`\
+$ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring php7.3-mysql php7.3-dev zip unzip php7.3-zip`\
 $ `sudo apt-get install php-pear`\
-$ `sudo apt-get -y install php7.3-dev`\
 $ `sudo apt-get -y install gcc make autoconf libc-dev pkg-config`\
 $ `sudo apt-get -y install libmcrypt-dev`\
 $ `sudo pecl install mcrypt-1.0.2`\
@@ -61,6 +59,13 @@ $ `sudo service apache2 restart`\
 Install Git\
 $ `sudo apt-get install git`\
 $ `git clone **https://github.com/xxxxxxxx**`\
+$ `mkdir storage`\
+$ `mkdir storage/logs`\
+$ `mkdir storage/frameworks`\
+$ `mkdir storage/frameworks/views`\
+$ `mkdir storage/frameworks/sessions`\
+$ `mkdir storage/frameworks/cache`\
+$ `sudo chmod -R 755 storage`\
 \
 Installing Composer\
 $ `sudo curl -s https://getcomposer.org/installer | php`\
