@@ -48,3 +48,7 @@ $ sudo mv composer.phar /usr/local/bin/composer
 
 Install Git
 sudo apt-get install git
+
+ISSUES:
+increase 
+`$ sudo nano /etc/php/7.0/apache2/php.ini`
