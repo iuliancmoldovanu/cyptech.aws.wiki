@@ -42,7 +42,8 @@ $ `sudo nano /etc/php/7.3/apache2/php.ini`\
 And add "extension=mcrypt.so" to php.ini\
 \
 Installing Composer\
-$ `sudo apt install composer`\
+$ `sudo curl -s https://getcomposer.org/installer | php`\
+$ `sudo mv composer.phar /usr/local/bin/composer`\
 \
 Install Git\
 $ `sudo apt-get install git`\
