@@ -57,7 +57,7 @@ upload_max_filesize = 1500M\
 \
 #Setup Virtual Server\
 $ `cd /etc/apache2/sites-available`\
-$`sudo nano laravel.conf`\
+$`sudo nano filename.conf`\
 $ `sudo a2dissite 000-default.conf`\
 $ `sudo a2ensite filename.conf`\
 $ `sudo a2enmod rewrite`\
