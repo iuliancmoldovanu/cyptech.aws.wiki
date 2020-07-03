@@ -2,8 +2,8 @@
 SSH, HTTP and MYSQL
 \
 #Connect SSH command\
-$ `chmod 400 path/to/xxx.pem`\
-$ `ssh -i path/to/xxx.pem ubuntu@ecX-XX-XX-XX-XX.xxxxxx.compute.amazonaws.com`\
+$ `chmod 400 **path/to/xxx.pem**`\
+$ `ssh -i **path/to/xxx.pem** ubuntu@**ecX-XX-XX-XX-XX.xxxxxx.compute.amazonaws.com**`\
 \
 #Install Apache\
 $ `sudo apt-get update`\
@@ -57,8 +57,8 @@ upload_max_filesize = 1500M\
 \
 #Setup Virtual Server\
 $ `cd /etc/apache2/sites-available`\
-$`sudo nano filename.conf`\
+$`sudo nano **filename.conf**`\
 $ `sudo a2dissite 000-default.conf`\
-$ `sudo a2ensite filename.conf`\
+$ `sudo a2ensite **filename.conf**`\
 $ `sudo a2enmod rewrite`\
 $ `sudo service apache2 restart`\
