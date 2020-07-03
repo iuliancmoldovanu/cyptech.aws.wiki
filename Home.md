@@ -55,7 +55,7 @@ memory_limit = 1500M\
 post_max_size = 1500M\
 upload_max_filesize = 1500M\
 \
-#Setup Virtual Server
+#Setup Virtual Server\
 $ `cd /etc/apache2/sites-available`\
 $`sudo nano laravel.conf`\
 $ `sudo a2dissite 000-default.conf`\
