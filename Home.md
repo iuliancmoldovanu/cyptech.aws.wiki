@@ -7,7 +7,7 @@ $ `ssh -i **path/to/xxx.pem** ubuntu@**ecX-XX-XX-XX-XX.xxxxxx.compute.amazonaws.
 \
 #Install Apache\
 $ `sudo apt-get update`\
-$ `sudo apt-get install apache2`\
+$ `sudo apt-get -y install apache2`\
 #Check your Web Server\
 $ `sudo systemctl status apache2`\
 \
