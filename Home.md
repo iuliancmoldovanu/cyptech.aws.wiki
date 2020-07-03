@@ -50,5 +50,9 @@ Install Git
 sudo apt-get install git
 
 ISSUES:
-increase 
-`$ sudo nano /etc/php/7.0/apache2/php.ini`
+increase\
+$ `sudo nano /etc/php/7.0/apache2/php.ini`
+
+memory_limit = 1500M
+post_max_size = 1500M
+upload_max_filesize = 1500M
