@@ -58,7 +58,7 @@ $ `sudo apt-get install git`\
 $ `git clone **https://github.com/xxxxxxxx**`\
 $ `mkdir storage storage/logs storage/frameworks storage/frameworks/views storage/frameworks/sessions storage/frameworks/cache`\
 $ `touch storage/logs/laravel.log`\
-$ `sudo chmod -R 755 storage`\
+$ `sudo chmod -R 777 storage`\
 \
 Installing Composer\
 $ `sudo curl -s https://getcomposer.org/installer | php`\
