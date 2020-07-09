@@ -30,7 +30,7 @@ Installing PHP and Extensions\
 $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
 $ `sudo apt-get update`\
-$ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring php7.3-mysql php7.3-dev zip unzip php7.3-zip`\
+$ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring php7.3-mysql php7.3-dev zip unzip php7.3-zip php7.3-intl`\
 $ `sudo apt-get install php-pear`\
 $ `sudo apt-get -y install gcc make autoconf libc-dev pkg-config`\
 $ `sudo apt-get -y install libmcrypt-dev`\
