@@ -51,3 +51,5 @@ sudo /usr/sbin/apachectl restart
 
 
 https://getgrav.org/blog/macos-catalina-apache-multiple-php-versions
+
+https://github.com/eXolnet/homebrew-deprecated/issues/24
