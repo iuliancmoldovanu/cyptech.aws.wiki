@@ -1,4 +1,4 @@
-#Setup AWS EC2 Instance
+#Setup AWS EC2 Instance Ubuntu 20.04 \
 SSH, HTTP and MYSQL
 \
 #Connect SSH command\
@@ -22,7 +22,7 @@ $ `sudo apt-get update`\
 \
 Warning: When the first prompt appears, apache2 is highlighted, but not selected. If you do not hit Space to select Apache, the installer will not move the necessary files during installation. Hit Space, Tab, and then Enter to select Apache.\
 \
-$ `sudo apt-get install phpmyadmin php-mbstring php-gettext`\
+$ `sudo apt-get install phpmyadmin php-mbstring`\
 \
 #Paste your IP address in the browser xx.xxx.xxx.xxx/phpmyadmin and you should Login for PhpMyAdmin\
 \
@@ -30,16 +30,16 @@ Installing PHP and Extensions\
 $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
 $ `sudo apt-get update`\
-$ `sudo apt-get -y install php7.3 php7.3-xml php7.3-gd php7.3-opcache php7.3-mbstring php7.3-mysql php7.3-dev zip unzip php7.3-zip php7.3-intl php-pear gcc make autoconf libc-dev pkg-config libmcrypt-dev`\
-$ `sudo pecl install mcrypt-1.0.2`\
-$ `sudo apt-get install libapache2-mod-php7.3`\
+$ `sudo apt-get -y install php7.1 php7.1-xml php7.1-gd php7.1-opcache php7.1-mbstring php7.1-mysql php7.1-dev zip unzip php7.1-zip php7.1-intl php-pear gcc make autoconf libc-dev pkg-config libmcrypt-dev`\
+$ `sudo pecl install mcrypt-1.0.0`\
+$ `sudo apt-get install libapache2-mod-php7.1`\
 \
-$ `sudo nano /etc/php/7.3/apache2/php.ini`\
+$ `sudo nano /etc/php/7.1/apache2/php.ini`\
 And add "extension=mcrypt.so" to php.ini\
 \
 ISSUES:\
 increase upload mysql file\
-$ `sudo nano /etc/php/7.0/apache2/php.ini`\
+$ `sudo nano /etc/php/7.1/apache2/php.ini`\
 \
 memory_limit = 1500M\
 post_max_size = 1500M\
