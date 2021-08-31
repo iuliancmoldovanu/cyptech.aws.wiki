@@ -1,4 +1,4 @@
-#Setup AWS EC2 Instance\
+#Setup AWS EC2 Instance
 SSH, HTTP and MYSQL
 \
 #Connect SSH command\
