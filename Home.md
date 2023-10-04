@@ -29,6 +29,7 @@ $ `sudo apt-get install phpmyadmin php-mbstring`\
 Installing PHP and Extensions\
 $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
+$ `sudo apt-get install php7.1 php7.1-fpm`\
 $ `sudo apt-get update`\
 $ `sudo apt-get -y install php7.1 php7.1-xml php7.1-gd php7.1-opcache php7.1-mbstring php7.1-mysql php7.1-dev zip unzip php7.1-zip php7.1-intl php-pear gcc make autoconf libc-dev pkg-config libmcrypt-dev`\
 $ `sudo pecl install mcrypt-1.0.0`\
