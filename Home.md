@@ -19,6 +19,7 @@ $ `sudo apt-get install mysql-server`\
 $ `sudo mysql`\
 $ `SELECT user,authentication_string,plugin,host FROM mysql.user;`\
 $ `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '**password**';`\
+$ `ALTER USER 'iulian'@'localhost' IDENTIFIED WITH mysql_native_password BY '**password**';`\
 \
 Install phpMyAdmin\
 $ `sudo apt-get update`\
