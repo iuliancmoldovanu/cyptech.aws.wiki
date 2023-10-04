@@ -26,10 +26,6 @@ $ `sudo apt-get update`\
 \
 Warning: When the first prompt appears, apache2 is highlighted, but not selected. If you do not hit Space to select Apache, the installer will not move the necessary files during installation. Hit Space, Tab, and then Enter to select Apache.\
 \
-$ `sudo apt-get install phpmyadmin php-mbstring`\
-\
-#Paste your IP address in the browser xx.xxx.xxx.xxx/phpmyadmin and you should Login for PhpMyAdmin\
-\
 Installing PHP and Extensions\
 $ `sudo apt-get upgrade`\
 $ `sudo add-apt-repository ppa:ondrej/php`\
